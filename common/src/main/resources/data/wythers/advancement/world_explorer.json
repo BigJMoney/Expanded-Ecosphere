@@ -2819,24 +2819,7 @@
           }
         ]
       }
-    },
-    "wythers:underground": {
-      "trigger": "minecraft:location",
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "wythers:underground"
-              }
-            }
-          }
-        ]
-      }
-    },
-    "wythers:mushroom_caves": {
+    },    "wythers:mushroom_caves": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": [
@@ -3532,9 +3515,6 @@
     ],
     [
       "wythers:volcanic_chamber"
-    ],
-    [
-      "wythers:underground"
     ],
     [
       "wythers:mushroom_caves"

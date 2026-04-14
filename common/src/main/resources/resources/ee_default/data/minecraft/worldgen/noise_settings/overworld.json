@@ -2309,8 +2309,7 @@
                               "if_true": {
                                 "type": "minecraft:biome",
                                 "biome_is": [
-                                  "minecraft:dripstone_caves",
-                                  "wythers:underground"
+                                  "minecraft:dripstone_caves"
                                 ]
                               },
                               "then_run": {
@@ -4789,8 +4788,7 @@
                               "if_true": {
                                 "type": "minecraft:biome",
                                 "biome_is": [
-                                  "minecraft:dripstone_caves",
-                                  "wythers:underground"
+                                  "minecraft:dripstone_caves"
                                 ]
                               },
                               "then_run": {

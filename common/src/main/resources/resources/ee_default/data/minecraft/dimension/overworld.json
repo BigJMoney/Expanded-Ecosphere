@@ -122137,36 +122137,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -1.05,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -122180,66 +122150,6 @@
             "continentalness": [
               -1.05,
               -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.1
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              -1.05,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.1
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -1.05,
-              -0.19
             ],
             "erosion": [
               -1,
@@ -122317,36 +122227,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.1,
-              0.55
-            ],
-            "humidity": [
-              0.075,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -1.05,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -122377,36 +122257,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.42,
-              0.55
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -1.05,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -122467,36 +122317,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.55,
-              0.62
-            ],
-            "humidity": [
-              -0.35,
-              -0.1
-            ],
-            "continentalness": [
-              -1.05,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -122510,36 +122330,6 @@
             "continentalness": [
               -1.05,
               -0.8
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.55,
-              0.62
-            ],
-            "humidity": [
-              0.1,
-              0.3
-            ],
-            "continentalness": [
-              -1.05,
-              -0.11
             ],
             "erosion": [
               -1,
@@ -122720,36 +122510,6 @@
             "continentalness": [
               -1.05,
               -0.8
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.1,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.8,
-              -0.11
             ],
             "erosion": [
               -1,
@@ -122797,36 +122557,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.8,
-              -0.19
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -122857,36 +122587,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              -0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -122908,36 +122608,6 @@
             "weirdness": [
               -1,
               -0.05
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -1,
-              -0.93333334
             ],
             "depth": [
               0.35000000000000003,
@@ -123067,36 +122737,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.45,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -123118,66 +122758,6 @@
             "weirdness": [
               -1,
               1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.2
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.5700000000000001
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              -1,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.93333334
             ],
             "depth": [
               0.35000000000000003,
@@ -123277,36 +122857,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.55,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.05
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -123323,36 +122873,6 @@
             ],
             "erosion": [
               -1,
-              0.05
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              -0.375,
               0.05
             ],
             "weirdness": [
@@ -123637,36 +123157,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.5700000000000001,
-              0.59
-            ],
-            "humidity": [
-              0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.05,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:volcanic_chamber",
           "parameters": {
             "temperature": [
@@ -123688,36 +123178,6 @@
             "weirdness": [
               -1,
               -0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
             ],
             "depth": [
               0.35000000000000003,
@@ -123757,36 +123217,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.2,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -123808,36 +123238,6 @@
             "weirdness": [
               -1,
               -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.93333334
             ],
             "depth": [
               0.35000000000000003,
@@ -124447,36 +123847,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.5700000000000001
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.43
-            ],
-            "weirdness": [
-              -1,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:volcanic_chamber",
           "parameters": {
             "temperature": [
@@ -124627,66 +123997,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:volcanic_chamber",
           "parameters": {
             "temperature": [
@@ -124708,66 +124018,6 @@
             "weirdness": [
               -1,
               -0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.3,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.3,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -1,
-              -0.4
             ],
             "depth": [
               0.35000000000000003,
@@ -125767,66 +125017,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.5700000000000001
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              0.03
-            ],
-            "erosion": [
-              -1,
-              0.55
-            ],
-            "weirdness": [
-              -0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              -1,
-              0.55
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.05
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -125887,66 +125077,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:volcanic_chamber",
           "parameters": {
             "temperature": [
@@ -125968,66 +125098,6 @@
             "weirdness": [
               -0.93333334,
               -0.7666667
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.5700000000000001,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.5700000000000001,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              1
             ],
             "depth": [
               0.35000000000000003,
@@ -126067,36 +125137,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -126118,36 +125158,6 @@
             "weirdness": [
               -0.93333334,
               0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.2,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
             ],
             "depth": [
               0.35000000000000003,
@@ -126217,36 +125227,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              0.43,
-              0.55
-            ],
-            "weirdness": [
-              -0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -126268,126 +125248,6 @@
             "weirdness": [
               -0.93333334,
               1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.5700000000000001,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              0.5700000000000001,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
             ],
             "depth": [
               0.35000000000000003,
@@ -126440,36 +125300,6 @@
             "continentalness": [
               -0.11,
               0.8
-            ],
-            "erosion": [
-              0.5700000000000001,
-              1
-            ],
-            "weirdness": [
-              -0.93333334,
-              -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
             ],
             "erosion": [
               0.5700000000000001,
@@ -126808,66 +125638,6 @@
             "weirdness": [
               -0.93333334,
               -0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              0.03
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.7666667,
-              -0.56666666
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              0.03
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.7666667,
-              -0.56666666
             ],
             "depth": [
               0.35000000000000003,
@@ -126967,66 +125737,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -127048,96 +125758,6 @@
             "weirdness": [
               -0.4,
               0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.55
-            ],
-            "weirdness": [
-              -0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              0.2
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.55
-            ],
-            "weirdness": [
-              -0.4,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.2,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.55
-            ],
-            "weirdness": [
-              -0.4,
-              0.93333334
             ],
             "depth": [
               0.35000000000000003,
@@ -127807,66 +126427,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -0.4,
-              -0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -0.4,
-              -0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -128428,66 +126988,6 @@
             "weirdness": [
               -0.4,
               0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.3,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.55
-            ],
-            "weirdness": [
-              -0.4,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.3,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.55
-            ],
-            "weirdness": [
-              -0.4,
-              1
             ],
             "depth": [
               0.35000000000000003,
@@ -129757,36 +128257,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.05,
-              0.55
-            ],
-            "weirdness": [
-              -0.26666668,
-              0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -129803,36 +128273,6 @@
             ],
             "erosion": [
               0.05,
-              0.55
-            ],
-            "weirdness": [
-              -0.26666668,
-              0.26666668
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.8
-            ],
-            "erosion": [
-              0.43,
               0.55
             ],
             "weirdness": [
@@ -130486,36 +128926,6 @@
             "humidity": [
               0.7000000000000001,
               1
-            ],
-            "continentalness": [
-              -0.19,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.05
-            ],
-            "weirdness": [
-              -0.05,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
             ],
             "continentalness": [
               -0.19,
@@ -130717,36 +129127,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.43,
-              1
-            ],
-            "weirdness": [
-              -0.05,
-              0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -130768,36 +129148,6 @@
             "weirdness": [
               -0.05,
               0.4
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              -0.05,
-              0.05
             ],
             "depth": [
               0.35000000000000003,
@@ -133657,66 +132007,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.26666668,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.26666668,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:volcanic_chamber",
           "parameters": {
             "temperature": [
@@ -133734,66 +132024,6 @@
             "erosion": [
               0.43,
               1
-            ],
-            "weirdness": [
-              0.26666668,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.26666668,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              0.03,
-              0.3
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
             ],
             "weirdness": [
               0.26666668,
@@ -134377,36 +132607,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              0.03
-            ],
-            "erosion": [
-              0.43,
-              0.55
-            ],
-            "weirdness": [
-              0.4,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -134497,126 +132697,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:mushroom_caves",
           "parameters": {
             "temperature": [
@@ -134663,66 +132743,6 @@
             ],
             "erosion": [
               0.55,
-              1
-            ],
-            "weirdness": [
-              0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              0.5700000000000001,
-              1
-            ],
-            "weirdness": [
-              0.4,
-              0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              0.5700000000000001,
               1
             ],
             "weirdness": [
@@ -134947,66 +132967,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              0.03
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.56666666,
-              0.7666667
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              0.03
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.56666666,
-              0.7666667
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -135088,66 +133048,6 @@
             "weirdness": [
               0.7666667,
               0.93333334
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.19,
-              -0.11
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.93333334,
-              1
             ],
             "depth": [
               0.35000000000000003,
@@ -135264,36 +133164,6 @@
             "erosion": [
               -1,
               -0.375
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.45,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              -1,
-              0.5700000000000001
             ],
             "weirdness": [
               0.93333334,
@@ -135487,36 +133357,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.5700000000000001,
-              0.59
-            ],
-            "humidity": [
-              0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.05,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:volcanic_chamber",
           "parameters": {
             "temperature": [
@@ -135547,66 +133387,6 @@
           }
         },
         {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -1.2,
-              -0.375
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              0.2,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "minecraft:lush_caves",
           "parameters": {
             "temperature": [
@@ -135623,66 +133403,6 @@
             ],
             "erosion": [
               0.43,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              -1,
-              -0.1
-            ],
-            "continentalness": [
-              -0.11,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.2
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
-            ],
-            "erosion": [
-              0.55,
               0.5700000000000001
             ],
             "weirdness": [
@@ -135740,36 +133460,6 @@
             "continentalness": [
               -0.11,
               0.8
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              1.05,
-              1.2
-            ],
-            "humidity": [
-              -1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              -0.11,
-              0.03
             ],
             "erosion": [
               0.55,
@@ -136494,66 +134184,6 @@
             "erosion": [
               -0.375,
               0.43
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.375,
-              1.05
-            ],
-            "humidity": [
-              0.3,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.3,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
-            ],
-            "weirdness": [
-              0.93333334,
-              1
-            ],
-            "depth": [
-              0.35000000000000003,
-              0.9
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:underground",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              1.05
-            ],
-            "humidity": [
-              -0.1,
-              0.7000000000000001
-            ],
-            "continentalness": [
-              0.3,
-              0.8
-            ],
-            "erosion": [
-              0.55,
-              0.5700000000000001
             ],
             "weirdness": [
               0.93333334,
